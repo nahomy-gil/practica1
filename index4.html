@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi tercer página web responsive</title>
+</head>
+<body>
+    <style>
+        body{
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.5;
+        }
+        header, nav, main, footer{
+            padding: 15px;
+        }
+        header{
+            background: #1f2937;
+            color: white;
+        }
+        nav{
+            background: #f3f4f6;
+        }
+        footer{
+            background: #1f2937;
+            color: white;
+            text-align: center;
+        }
+        .wrap{
+            max-width: 900px;
+            margin: auto;
+        }
+        nav a{
+            display: inline-block;
+            margin: 5px 10px 5px 0;
+            padding: 8px 10px;
+            background: white;
+            border: 1px solid #ddd;
+            text-decoration: none;
+            color: #111;
+        }
+        .caja{
+            background: #fafafa;
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        main div{
+            display: flex;
+            gap:30px;
+        }
+            .caja img{
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+
+    <header>
+        <div class="wrap">
+            <h1>Mi web responsive - Nahomy Gil</h1>
+            <p>Esto funciona bien en móvil sin casi usar media queries.</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="wrap">
+            <a href="#">Inicio</a>
+            <a href="#">Productos</a>
+            <a href="#">Galería</a>
+            <a href="#">Contacto</a>
+        </div>
+    </nav>
+
+    <main>
+        <div class="wrap">
+            <section class="caja">
+                <h2>Sección A</h2>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Iure sequi, voluptatibus tempore unde voluptates distinctio esse minima, rerum autem a illo provident! Odio praesentium voluptate accusantium et quas cumque nobis.</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem officiis inventore corrupti, laboriosam sit commodi. Architecto aut sapiente fuga dolor, eos pariatur repudiandae nam repellendus blanditiis mollitia ducimus reprehenderit dolorum!</p>
+                <img src="https://images7.memedroid.com/images/UPLOADED893/662034b226c89.jpeg" alt="gato">
+
+            </section>
+
+            <section class="caja">
+                <h2>Sección B</h2>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Adipisci temporibus ex reprehenderit facilis impedit et nostrum nihil enim architecto deserunt officia, eveniet, debitis voluptatum ipsa saepe maxime eaque animi quis!</p>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sapiente, magnam reprehenderit? Reiciendis, porro est soluta perferendis aspernatur illum saepe ipsam, adipisci vel itaque eveniet impedit, quas iure alias quo! Architecto!</p>
+                <img src="https://i.pinimg.com/736x/4e/24/ab/4e24abf99bec61046b7de3e1f9e6b8f4.jpg" alt="gatito">
+
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="wrap">
+            <p> 2026 - Ejemplo woooow responsive el mejor!!!!! vamos!!!</p>
+        </div>
+    </footer>
+    
+</body>
+</html>

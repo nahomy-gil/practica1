@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi primer página web responsive</title>
+</head>
+<body>
+    <style>
+        body{
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.5;
+        }
+        header, nav, main, footer{
+            padding: 15px;
+        }
+        header{
+            background: #333;
+            color: white;
+        }
+        nav{
+            background: #eee;
+            text-align: center;
+
+        }
+        footer{
+            background: #333;
+            color: white;
+            text-align: center;
+        }
+        /*Contenedor principal*/
+        .contenedor{
+            display: flex;
+            gap: 15px;
+            padding: 15px;
+        }
+        .col{
+            background: #f6f6f6;
+            padding: 15px;
+            flex: 1;
+            box-shadow: #8a8a8a 3px 3px 3px 3px;
+        }
+        @media (max-width: 700px){
+            .contenedor {
+                flex-direction: column;}
+        }
+
+        nav a{
+            margin-right: 10px;
+            text-decoration: none;
+            color:#333;
+                }
+        nav a:hover{
+            text-decoration: underline;
+            background: grey;
+        }
+        .contenedor img{
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+
+    <header>
+        <h1>Mi web responsive - Nahomy Gil</h1>
+        <p>Ejemplo simple para entender responsive.</p>
+    </header>
+
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Servicios</a>
+        <a href="#">Contacto</a>
+    </nav>
+
+    <main>
+        <div class="contenedor">
+        <section class="col">
+            <h2>Sección 1</h2>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Error ratione sequi quasi! Maiores ex tempore esse, sunt, doloremque ea, dolore natus illo aut maxime ipsum voluptatum optio. Expedita, voluptatum aliquid.</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia modi maiores dolorem iusto aut maxime iste provident molestias! Explicabo id expedita reiciendis ex cupiditate minima nisi autem dolor natus dolores!</p>
+            <img src="https://images7.memedroid.com/images/UPLOADED893/662034b226c89.jpeg" alt="gato">
+            </section>
+
+        <section class="col">
+            <h2>Sección 2</h2>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quis aspernatur libero, quia accusamus tenetur maiores. Aliquid repellat id distinctio fugit veniam repudiandae ipsa quia aut provident, reprehenderit praesentium incidunt. Nisi.</p>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptatum, illo aspernatur! Facere esse reprehenderit reiciendis, odit quo aspernatur quibusdam dignissimos quis non unde blanditiis repellendus commodi at consequuntur? Tenetur, doloribus?</p>
+            <img src="https://i.pinimg.com/736x/4e/24/ab/4e24abf99bec61046b7de3e1f9e6b8f4.jpg" alt="gatito">
+        </section>
+
+        <section class="col">
+            <h2>Sección 3</h2>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quis aspernatur libero, quia accusamus tenetur maiores. Aliquid repellat id distinctio fugit veniam repudiandae ipsa quia aut provident, reprehenderit praesentium incidunt. Nisi.</p>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptatum, illo aspernatur! Facere esse reprehenderit reiciendis, odit quo aspernatur quibusdam dignissimos quis non unde blanditiis repellendus commodi at consequuntur? Tenetur, doloribus?</p>
+        </section>
+
+        <section class="col">
+            <h2>Sección 4</h2>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quis aspernatur libero, quia accusamus tenetur maiores. Aliquid repellat id distinctio fugit veniam repudiandae ipsa quia aut provident, reprehenderit praesentium incidunt. Nisi.</p>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptatum, illo aspernatur! Facere esse reprehenderit reiciendis, odit quo aspernatur quibusdam dignissimos quis non unde blanditiis repellendus commodi at consequuntur? Tenetur, doloribus?</p>
+        </section>
+
+        <section class="col">
+            <h2>Sección 5</h2>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quis aspernatur libero, quia accusamus tenetur maiores. Aliquid repellat id distinctio fugit veniam repudiandae ipsa quia aut provident, reprehenderit praesentium incidunt. Nisi.</p>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptatum, illo aspernatur! Facere esse reprehenderit reiciendis, odit quo aspernatur quibusdam dignissimos quis non unde blanditiis repellendus commodi at consequuntur? Tenetur, doloribus?</p>
+        </section>
+
+
+        </div>
+    </main>
+
+    <footer>
+        <p>2026 - Ejemplo</p>
+    </footer>
+</body>
+</html>

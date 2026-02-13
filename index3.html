@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+        <style>
+        body{
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.5;
+        }
+        header, nav, main, footer{
+            padding: 15px;
+        }
+        header{
+            background: #7546e2;
+            color: white;
+        }
+        nav{
+            background: #e4d4ff;
+            text-align: center;
+
+        }
+        footer{
+            background: #7546e2;
+            color: white;
+            text-align: center;
+        }
+        .grid{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            padding:15px;
+        }
+        .caja{
+            background: #f7fafc;
+            padding:15px;
+            border:1px solid #ddd;
+        }
+
+        @media(max-width: 700px){
+            .grid { grid-template-columns: 1fr;
+            }
+        h1{
+            font-size: 50px;}
+            p{
+                font-size: 55px;
+            }
+        }
+        nav a{
+            margin-right: 10px;
+            text-decoration: none;
+            color:#ffff;
+        }
+
+    </style>
+    <header>
+        <h1>Mi web responsive - Nahomy Gil</h1>
+        <p>Ejemplo simple para entender responsive.</p>
+    </header>
+
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Servicios</a>
+        <a href="#">Contacto</a>
+    </nav>
+
+    <main>
+        <div class="grid">
+        <section class="caja">
+            <h2>Artículo 1</h2>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Error ratione sequi quasi! Maiores ex tempore esse, sunt, doloremque ea, dolore natus illo aut maxime ipsum voluptatum optio. Expedita, voluptatum aliquid.</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia modi maiores dolorem iusto aut maxime iste provident molestias! Explicabo id expedita reiciendis ex cupiditate minima nisi autem dolor natus dolores!</p>
+            </section>
+
+        <article class="caja">
+            <h2>Artículo 2</h2>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quis aspernatur libero, quia accusamus tenetur maiores. Aliquid repellat id distinctio fugit veniam repudiandae ipsa quia aut provident, reprehenderit praesentium incidunt. Nisi.</p>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptatum, illo aspernatur! Facere esse reprehenderit reiciendis, odit quo aspernatur quibusdam dignissimos quis non unde blanditiis repellendus commodi at consequuntur? Tenetur, doloribus?</p>
+        </article>
+
+
+
+        </div>
+    </main>
+
+    <footer>
+        <p>2026 - Ejemplo</p>
+    </footer>
+</body>
+</html>
